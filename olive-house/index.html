@@ -1,0 +1,8 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>עקבות של שיחה</title><link rel="stylesheet" href="house.css"></head>
+<body><main id="book"><header><span class="leaf" aria-hidden="true">❧</span><b>עקבות של שיחה</b><span id="desk"></span></header>
+<section id="page"><h1 id="question">פותחים את הפנקס…</h1><div id="traces" class="lines" role="region" aria-label="עקבות מהשיחה"></div>
+<form id="entry" hidden><label class="sr" for="body">עקבה חדשה</label><textarea id="body" maxlength="280" rows="2" placeholder="איזה רעיון או שאלה תרצו להשאיר כאן?" required></textarea>
+<div class="actions"><label class="round">סבב <select id="round" aria-label="סבב השיחה"></select></label><button class="primary" id="write">להשאיר עקבה</button></div></form>
+<button type="button" class="link" id="harvest" hidden>איסוף מכל השולחנות ←</button></section>
+<section id="all" hidden><h1>מה עלה בבית הקפה?</h1><div id="collection" class="scroll"></div><div class="actions"><button id="back">חזרה לשולחן</button><button id="download">שמירת האוסף</button></div></section>
+<p role="status" id="status"></p></main><script type="module" src="cafe.js"></script></body></html>
